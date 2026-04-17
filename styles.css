@@ -1,0 +1,74 @@
+Here’s a clean CSS stylesheet you can use to style the survey form I shared earlier:
+/* General page styling */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f7f8;
+  margin: 0;
+  padding: 20px;
+}
+
+/* Form container */
+form {
+  background: #fff;
+  padding: 25px;
+  border-radius: 8px;
+  max-width: 500px;
+  margin: auto;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Headings */
+h2 {
+  text-align: center;
+  color: #333;
+}
+
+/* Labels */
+label {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 5px;
+  color: #555;
+}
+
+/* Inputs and textarea */
+input[type="text"],
+input[type="email"],
+textarea,
+select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+/* Radio buttons */
+input[type="radio"] {
+  margin-right: 8px;
+}
+
+/* Submit button */
+input[type="submit"] {
+  background-color: #4CAF50;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  width: 100%;
+  font-size: 16px;
+}
+
+input[type="submit"]:hover {
+  background-color: #45a049;
+}
+
+
+✨ This CSS will:
+- Center the form with a card-like look
+- Add padding, rounded corners, and a subtle shadow
+- Style inputs for a clean, modern feel
+- Make the submit button stand out with a hover effect
+Would you like me to combine the HTML and CSS into one file (using <style> inside the HTML) so you can copy-paste it directly and run it?
